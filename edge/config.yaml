@@ -1,0 +1,35 @@
+node:
+  id: "node-01"
+  name: "North Ridge Sensor"
+  location:
+    lat: -0.3031
+    lon: 36.0800
+
+sdr:
+  reference:
+    device_index: 0
+    sample_rate: 2400000
+    center_freq: 98.1e6
+    gain: 30
+  surveillance:
+    device_index: 1
+    sample_rate: 2400000
+    center_freq: 98.1e6
+    gain: 40
+
+processing:
+  integration_time_s: 0.5
+  max_range_m: 15000
+  max_doppler_hz: 150
+  cfar:
+    guard_cells: 4
+    training_cells: 16
+    threshold_db: 12.0
+  min_track_length: 3
+  min_speed_mps: 1.5
+  max_speed_mps: 45.0
+
+simulation:
+  enabled: true
+  target_count: 3
+  update_interval_s: 2.0
